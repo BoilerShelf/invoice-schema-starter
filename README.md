@@ -6,6 +6,8 @@ Invoice data extraction in Python with LangChain structured output: the model co
 
 You bring the model: add your own API key, or plug in your own LangChain or LlamaIndex model. Without a key the app still starts, and an extract request returns a clear error that names the variable to set.
 
+Need the full application? See [Document Workflow Delivery Kit](https://www.boilershelf.com/store/ai-agent-boilerplates/document-workflow-delivery-kit?utm_source=github&utm_medium=readme&utm_campaign=invoice-schema-starter).
+
 ## Example: invoice JSON with a wrong total
 
 A real run with `gemini-3.5-flash-lite` on the shipped sample `total-wrong`, a made-up invoice that prints a total of 387.00 for 350.00 plus 28.00 of tax:
@@ -284,6 +286,8 @@ All settings are environment variables, read from `backend/.env`. See `backend/.
 
 ## Run without Docker
 
+On an Intel Mac, `uv sync --extra docling` fails, because the locked `torch` that Docling needs has no build for it. Use the Docker quick start, or leave out the extra and send text or use `OCR_PROVIDER=gemini`.
+
 Needs Python 3.12 or newer and [uv](https://docs.astral.sh/uv/).
 
 ```bash
@@ -336,6 +340,18 @@ This is a starter that shows one pattern. It has no user interface, no image fil
 ## Taking it further
 
 To use this for real you would add: a place to store invoices, a screen where a person corrects flagged fields, a duplicate check, and rules agreed with your finance team.
+
+## Free kit or full kit
+
+| | This free kit | [Document Workflow Delivery Kit](https://www.boilershelf.com/store/ai-agent-boilerplates/document-workflow-delivery-kit?utm_source=github&utm_medium=readme&utm_campaign=invoice-schema-starter) |
+|---|---|---|
+| Interface | API only | Next.js web app |
+| Files | Invoice text and PDF | PDF, image, text and Markdown, up to 50 MB |
+| Rules | Six, fixed in code | 14 validation rule types |
+| Review | A `needs_review` status | Review queue to correct, approve or reject |
+| Saved data and export | None | Document history, CSV and JSON export, signed webhooks |
+
+The full kit column comes from its product page. Editions differ.
 
 ## FAQ
 
