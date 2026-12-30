@@ -250,7 +250,7 @@ For your own model, set `MODEL_PROVIDER=custom` and `MODEL_FACTORY=module:functi
 | `docling` (default) | Your machine | The `docling` extra. No key |
 | `gemini` | Google | `GOOGLE_API_KEY`, or `MODEL_API_KEY` when `MODEL_PROVIDER=google_genai`. Model in `OCR_MODEL_NAME` |
 
-**What has been checked.** On 2026-12-29, on Linux without Docker, `google_genai` with `gemini-3.5-flash-lite` answered real requests. All invoices were made up:
+**What has been checked.** On 2026-12-30, on Linux without Docker, `openai` with `gpt-6-luna` extracted the seven made-up text samples: the two clean ones passed and the five with a planted fault were marked `needs_review`. PDFs were not run with OpenAI. On 2026-12-29, on Linux without Docker, `google_genai` with `gemini-3.5-flash-lite` answered real requests. All invoices were made up:
 
 | Sample | Result |
 |---|---|
@@ -265,7 +265,7 @@ The two PDFs in `backend/samples/pdf/` gave `total`, each with the Docling reade
 
 On 2026-12-30 the Docker image was built and started on Linux. A request without a key gave the clear error. With a stand-in model, one sample and both PDFs, read by Docling in the container, gave `total`.
 
-Not run against the real provider: OpenAI (the default), Anthropic, Groq, LlamaIndex and custom models. Not run at all: real invoices, real scans, two-page PDFs with a real reader, macOS, Windows. Confirm your key and model id on first use.
+Not run against the real provider: Anthropic, Groq, LlamaIndex and custom models. Not run at all: real invoices, real scans, two-page PDFs with a real reader, macOS, Windows. Confirm your key and model id on first use.
 
 ## Configuration
 
