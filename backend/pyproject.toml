@@ -1,0 +1,65 @@
+[project]
+name = "invoice-schema-starter-backend"
+version = "0.1.0"
+description = "Turn invoice text into checked JSON with FastAPI and LangChain structured output."
+requires-python = ">=3.12"
+dependencies = [
+    "fastapi",
+    "uvicorn[standard]",
+    "pydantic-settings",
+    "langchain",
+    "langchain-core",
+    "langchain-openai",
+    # Every other provider too, so that a plain `uv sync` is enough to switch between them.
+    "langchain-anthropic",
+    "langchain-google-genai",
+    "langchain-groq",
+    "llama-index-core",
+    "llama-index-llms-openai",
+    # PDF input: the file upload, and counting and checking pages before anything reads them.
+    "python-multipart",
+    "pypdf",
+]
+
+# The provider extras repeat packages listed above, so that the commands in error messages work.
+[project.optional-dependencies]
+anthropic = ["langchain-anthropic"]
+google = ["langchain-google-genai"]
+groq = ["langchain-groq"]
+llamaindex = ["llama-index-core", "llama-index-llms-openai"]
+# The local PDF reader. Large: it brings PyTorch.
+docling = ["docling[rapidocr]", "torch", "torchvision"]
+
+[dependency-groups]
+dev = ["pytest", "pytest-asyncio", "httpx", "ruff"]
+
+# On Linux the default PyTorch packages include graphics card libraries of several gigabytes.
+[[tool.uv.index]]
+name = "pytorch-cpu"
+url = "https://download.pytorch.org/whl/cpu"
+explicit = true
+
+[tool.uv.sources]
+torch = [{ index = "pytorch-cpu", marker = "sys_platform == 'linux'" }]
+torchvision = [{ index = "pytorch-cpu", marker = "sys_platform == 'linux'" }]
+
+[tool.pytest.ini_options]
+asyncio_mode = "auto"
+asyncio_default_fixture_loop_scope = "function"
+testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py312"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP", "SIM"]
+# FastAPI declares dependencies as Depends(...) defaults.
+ignore = ["B008"]
+
+# For plain pip: without this, setuptools refuses a folder with several top-level packages.
+[tool.setuptools]
+py-modules = ["main"]
+
+[tool.setuptools.packages.find]
+include = ["app*"]

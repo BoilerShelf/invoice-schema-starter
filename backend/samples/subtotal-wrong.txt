@@ -1,0 +1,14 @@
+Lakeview Print Shop
+12 Example Street, Sampletown
+
+INVOICE
+Invoice number: LV/2026/31
+Issue date: 2026-11-12
+
+Description | Qty | Unit price | Amount
+Posters, A2 | 20 | 3.40 | 68.00
+Flyers | 500 | 0.09 | 45.00
+
+Subtotal: GBP 131.00
+Tax: GBP 26.20
+Total: GBP 157.20

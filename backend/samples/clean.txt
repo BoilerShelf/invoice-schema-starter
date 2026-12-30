@@ -1,0 +1,15 @@
+Northwind Paper Co.
+12 Example Street, Sampletown
+
+INVOICE
+Invoice number: 000417
+Issue date: 2026-11-03
+Due date: 2026-12-03
+
+Description | Qty | Unit price | Amount
+A4 paper, 10 reams | 10 | 8.50 | 85.00
+Delivery | 1 | 15.00 | 15.00
+
+Subtotal: USD 100.00
+Tax: USD 8.00
+Total: USD 108.00

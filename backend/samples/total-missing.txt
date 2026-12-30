@@ -1,0 +1,13 @@
+Oakline Furniture
+12 Example Street, Sampletown
+
+INVOICE
+Invoice number: OF-7730
+Issue date: 2026-11-21
+Due date: 2026-12-21
+
+Description | Qty | Unit price | Amount
+Desk lamp | 3 | 42.00 | 126.00
+
+Subtotal: EUR 126.00
+Tax: EUR 23.94

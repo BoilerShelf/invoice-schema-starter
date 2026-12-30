@@ -1,0 +1,14 @@
+Copper Kettle Catering
+12 Example Street, Sampletown
+
+INVOICE
+Invoice number: CK-0092
+Issue date: 2026-11-18
+Due date: 2026-11-25
+
+Description | Qty | Unit price | Amount
+Lunch, per person | 25 | 14.00 | 350.00
+
+Subtotal: USD 350.00
+Tax: USD 28.00
+Total: USD 387.00

@@ -1,0 +1,15 @@
+Harbour Tools Ltd
+12 Example Street, Sampletown
+
+INVOICE
+Invoice number: HT-2026-0088
+Issue date: 2026-10-14
+Due date: 2026-11-13
+
+Description | Qty | Unit price | Amount
+Workbench | 4 | 1,250.00 | 5,000.00
+Vice, large | 4 | 95.50 | 382.00
+
+Subtotal: EUR 5,382.00
+Tax: EUR 1,022.58
+Total: EUR 6,404.58

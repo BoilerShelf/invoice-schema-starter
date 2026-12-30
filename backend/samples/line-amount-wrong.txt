@@ -1,0 +1,15 @@
+Pinecone Garden Supply
+12 Example Street, Sampletown
+
+INVOICE
+Invoice number: PG-551
+Issue date: 2026-11-09
+Due date: 2026-12-09
+
+Description | Qty | Unit price | Amount
+Watering can | 6 | 12.00 | 75.00
+Delivery | 1 | 15.00 | 15.00
+
+Subtotal: USD 90.00
+Tax: USD 7.20
+Total: USD 97.20
