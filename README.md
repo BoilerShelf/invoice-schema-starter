@@ -261,7 +261,9 @@ For your own model, set `MODEL_PROVIDER=custom` and `MODEL_FACTORY=module:functi
 
 The two PDFs in `backend/samples/pdf/` gave `total`, each with the Docling reader and with the Gemini reader. Three further invoices typed as text, with a discount and shipping, with a discount already in the subtotal, and with tax already in the prices, gave `passed`.
 
-Not run against the real provider: OpenAI (the default), Anthropic, Groq, LlamaIndex and custom models. Not run at all: real invoices, real scans, two-page PDFs with a real reader, macOS, Windows, Docker with the latest changes. Confirm your key and model id on first use.
+On 2026-12-30 the Docker image was built and started on Linux. A request without a key gave the clear error. With a stand-in model, one sample and both PDFs, read by Docling in the container, gave `total`.
+
+Not run against the real provider: OpenAI (the default), Anthropic, Groq, LlamaIndex and custom models. Not run at all: real invoices, real scans, two-page PDFs with a real reader, macOS, Windows. Confirm your key and model id on first use.
 
 ## Configuration
 
